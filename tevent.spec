@@ -46,8 +46,8 @@ dla kodu asynchronicznego.
 Summary:	Header files for tevent library
 Summary(pl.UTF-8):	Pliki nagłówkowe biblioteki tevent
 Group:		Development/Libraries
-Requires:	%{name} = %{version}-%{release}
-Requires:	talloc-devel >= 2:2.5.0
+Requires:	%{name}%{?_isa} = %{version}-%{release}
+Requires:	talloc-devel%{?_isa} >= 2:2.5.0
 
 %description devel
 Header files for tevent library.
@@ -59,8 +59,8 @@ Pliki nagłówkowe biblioteki tevent.
 Summary:	Python 3 bindings for tevent
 Summary(pl.UTF-8):	Interfejs Pythona 3 do tevent
 Group:		Libraries/Python
-Requires:	%{name} = %{version}-%{release}
-Requires:	python3-talloc >= 2:2.5.0
+Requires:	%{name}%{?_isa} = %{version}-%{release}
+Requires:	python3-talloc%{?_isa} >= 2:2.5.0
 
 %description -n python3-tevent
 Python 3 bindings for tevent.
